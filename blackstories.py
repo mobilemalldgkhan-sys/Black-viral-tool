@@ -34,9 +34,9 @@ keywords = [
 
 "black stories", "racist police", "racism stories", "touching stories", "veteran stories",
 
-"audio stories", "reddit stories", "real life stories", "life lessons",
+"audio stories", "reddit stories", "real life stories", "life lessons", "heartfelt moments",
 
-"black woman", "black ceo", "storytelling",
+"black woman", "black ceo", "storytelling", "social justice", "personal growth",
 
 "black maid", "single dad", "homeless",
 
